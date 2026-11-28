@@ -430,7 +430,7 @@ int main(int argc, char** argv)
         fprintf(stderr, "ERROR: could not load %s\n", argv[1]);
         return 1;
     }
-
+    
     derive_vfs_root(argv[1]);
     printf("[boot] VFS root: %s\n", ppu_vfs_root);
 
