@@ -77,3 +77,11 @@ cmake -B build -G Ninja -DPS3RECOMP_DIR=<path>/ps3recomp `
 cmake --build build -j 2
 $env:PS3_STDIO_UNBUFFERED="1"
 .\build\jjba_recomp.exe game\EBOOT.elf 2>&1 | Tee-Object run_log.txt
+```
+
+## Legal
+
+No Sony/Bandai Namco code, keys, assets or binaries are committed. Users supply
+their own dump. Unofficial, unaffiliated preservation/interop research.
+
+---
