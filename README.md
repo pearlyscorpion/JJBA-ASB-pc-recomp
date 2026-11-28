@@ -56,3 +56,12 @@ This project is for preservation/interop research. It ships **no** Sony or
 Bandai Namco code, keys, assets, or binaries. You must provide **your own dump**.
 JoJo's Bizarre Adventure and All-Star Battle are trademarks of their
 respective owners; this project is unaffiliated and unofficial.
+
+## Tooling & AI disclosure
+- **Lifting/recompilation:** [ps3recomp](https://github.com/sp00nznet/ps3recomp)
+  (deterministic lifter; no AI in the generated C++).
+- **Behavior reference:** RPCS3.
+- **AI assistance:** Claude (Anthropic) was used for reverse-engineering
+  guidance, build troubleshooting and documentation. Every binary-level claim
+  was verified against ELF/OPD evidence and run logs; all patches are
+  human-applied and human-tested.
