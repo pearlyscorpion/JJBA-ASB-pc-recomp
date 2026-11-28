@@ -1,0 +1,11 @@
+build/
+game/
+out/
+recompiled/ppu_recomp_*.cpp
+recompiled/ppu_recomp.h
+recompiled/ppu_hle_nids.cpp
+*.exe
+*.pdb
+*.obj
+*.log
+run_log*.txt
