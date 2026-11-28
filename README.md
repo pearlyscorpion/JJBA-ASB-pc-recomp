@@ -1,5 +1,7 @@
 # JJBA-ASB-recomp
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A work-in-progress **native PC static recompilation** of
 *JoJo's Bizarre Adventure: All-Star Battle* `[BLUS31405]` (PlayStation 3, 2013,
 CyberConnect2 / Bandai Namco), built on the
@@ -56,6 +58,7 @@ This project is for preservation/interop research. It ships **no** Sony or
 Bandai Namco code, keys, assets, or binaries. You must provide **your own dump**.
 JoJo's Bizarre Adventure and All-Star Battle are trademarks of their
 respective owners; this project is unaffiliated and unofficial.
+
 
 ## Tooling & AI disclosure
 - **Lifting/recompilation:** [ps3recomp](https://github.com/sp00nznet/ps3recomp)
