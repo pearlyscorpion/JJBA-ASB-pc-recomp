@@ -1,4 +1,3 @@
-```markdown
 # Progress — JJBA-ASB-recomp
 Last updated: 2026-12-03
 
